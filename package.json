@@ -1,0 +1,17 @@
+{
+  "name": "apilogs",
+  "version": "1.0.0",
+  "description": "High-throughput, low-overhead log ingestion API using Fastify + PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "fastify": "^5.2.1",
+    "pg": "^8.13.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
